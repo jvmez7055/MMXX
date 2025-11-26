@@ -1,0 +1,12 @@
+{
+  "name": "model-viewer",
+  "version": "1.0.0",
+  "description": "3D Model Viewer",
+  "scripts": {
+    "dev": "python3 server.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
